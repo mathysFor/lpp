@@ -81,8 +81,8 @@ export default function Home() {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-10">
-            <a href="#" className="font-sans text-[11px] font-medium tracking-widest text-white/40 hover:text-white transition-colors duration-300">STUDIO</a>
-            <a href="#" className="font-sans text-[11px] font-medium tracking-widest text-white/40 hover:text-white transition-colors duration-300">PROJETS</a>
+            <a href="#" className="font-sans text-[11px] font-medium tracking-widest text-white/40 hover:text-white transition-colors duration-300">PLAYLISTS</a>
+            <a href="#" className="font-sans text-[11px] font-medium tracking-widest text-white/40 hover:text-white transition-colors duration-300">TARIFS</a>
             <a href="#" className="font-sans text-[11px] font-medium tracking-widest text-white/40 hover:text-white transition-colors duration-300">CONTACT</a>
           </div>
           <button className="md:hidden text-white/40">
@@ -127,24 +127,24 @@ export default function Home() {
             <h1 className="font-sans text-[13vw] md:text-[10vw] lg:text-[8vw] font-black tracking-[-0.05em] text-white leading-[0.85] mb-6">
               <span className="block overflow-hidden">
                 <span className={`block transition-all duration-1000 delay-200 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
-                  CRAFTING
+                  MUSIQUE
                 </span>
               </span>
               <span className="block overflow-hidden">
                 <span className={`block text-lime-base transition-all duration-1000 delay-400 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
-                  SONIC
+                  LIBRE
                 </span>
               </span>
               <span className="block overflow-hidden">
                 <span className={`block text-white/15 transition-all duration-1000 delay-600 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
-                  IDENTITY
+                  DE DROITS
                 </span>
               </span>
             </h1>
 
             {/* Description */}
             <p className={`font-sans text-sm md:text-base text-white/40 max-w-md mx-auto leading-relaxed mb-8 transition-all duration-1000 delay-700 ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
-              Identités musicales sur-mesure pour les lieux d'exception.
+              Des playlists prêtes à l'emploi pour les commerçants. Musique originale, sans droits SACEM, diffusion illimitée.
             </p>
 
             {/* CTA */}
@@ -234,13 +234,13 @@ export default function Home() {
         {/* Bottom Stats - Center */}
         <div className={`hidden lg:flex absolute bottom-8 left-1/2 -translate-x-1/2 gap-16 transition-all duration-1000 delay-900 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}>
           <div className="text-center">
-            <span className="block font-sans text-2xl font-bold text-white/80">150+</span>
-            <span className="font-mono text-[9px] text-white/30 tracking-widest uppercase">Clients</span>
+            <span className="block font-sans text-2xl font-bold text-white/80">∞</span>
+            <span className="font-mono text-[9px] text-white/30 tracking-widest uppercase">Diffusion</span>
           </div>
           <div className="w-px h-10 bg-white/10"></div>
           <div className="text-center">
-            <span className="block font-sans text-2xl font-bold text-lime-base">500K</span>
-            <span className="font-mono text-[9px] text-white/30 tracking-widest uppercase">Streams</span>
+            <span className="block font-sans text-2xl font-bold text-lime-base">0€</span>
+            <span className="font-mono text-[9px] text-white/30 tracking-widest uppercase">Droits SACEM</span>
           </div>
         </div>
       </section>
@@ -256,19 +256,19 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24">
             <div className="reveal-trigger">
               <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.1] mb-6">
-                L'art de la <br/>
-                <span className="text-lime-base italic">curation.</span>
+                Votre musique, <br/>
+                <span className="text-lime-base italic">clé en main.</span>
               </h2>
             </div>
             <div className="flex flex-col justify-end space-y-6 reveal-trigger transition-delay-200">
               <p className="font-sans text-lg md:text-xl text-white/70 font-light leading-relaxed max-w-md">
-                Plus qu'une playlist, une identité sonore. Nous sculptons des ambiances sur-mesure pour les lieux qui ont une âme.
+                Des playlists pensées pour les pros. Lancez, diffusez, oubliez. Notre musique tourne toute la journée, sans vous soucier des droits.
               </p>
               <div className="w-full h-px bg-white/10"></div>
               <div className="flex gap-8 text-xs uppercase tracking-widest text-lime-base/80">
-                <span>Audio</span>
-                <span>Vidéo</span>
-                <span>Design Sonore</span>
+                <span>Sans droits</span>
+                <span>Prêt à jouer</span>
+                <span>Non-stop</span>
               </div>
             </div>
           </div>
@@ -352,7 +352,7 @@ export default function Home() {
           {/* Footer-like statement */}
           <div className="mt-24 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-end gap-8 reveal-trigger">
             <p className="font-serif text-2xl md:text-3xl text-white/40">
-              Votre ambiance, <br/> <span className="text-white">notre signature.</span>
+              Branchez. Diffusez. <br/> <span className="text-white">C'est tout.</span>
             </p>
             <div className="flex items-center gap-4">
               <span className="h-px w-12 bg-lime-base/50"></span>
